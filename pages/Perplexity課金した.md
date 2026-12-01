@@ -2,6 +2,8 @@
 title: "Perplexity課金した"
 ---
 
+[[Perplexity.ai]]
+
 from [[日記2024-02-16]]
 [[Perplexity]]課金した
 
