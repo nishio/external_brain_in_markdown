@@ -26,3 +26,9 @@ title: "GTDのピラミッド"
     - 滑走路と Inbox に当たるのが、AI が出す記録
     - 頭の中がこれで埋まると上の段を考える余裕がなくなる
 
+追記
+<img src='https://scrapbox.io/api/pages/nishio/grasp/icon' alt='grasp.icon' height="19.5"/>
+- Allen は「[[優先順位はトップダウンで決まる]]」とも書いています（2016 年版と『ひとつ上のGTD』の両方）
+    - 始めるのは下から、[[優先順位]]を決めるのは上から
+- Allen の語は「[[Horizons of Focus]]」（[[焦点の地平]]）と「[[altitude map]]」（[[高度の地図]]）です。
+    - 「ピラミッド」は西尾さんの側（と『エンジニアの知的生産術』）の呼び方、ということになります
