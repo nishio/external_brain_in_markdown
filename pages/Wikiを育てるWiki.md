@@ -4,7 +4,7 @@ title: "Wikiを育てるWiki"
 
 2026-07-02
 ![image](https://gyazo.com/463d340fd24d04bf0cc3e955ebbb3d74/thumb/1000)
-- 前回の話 [[LLM Wikiがなんのためのものか]]
+- 前回の話 [[AI知識ベースはなんのためのものか]]
 - A→B:
     - 前回の解説の4→5→6の経路で発展するとCLAUDE.mdが大きくなってから分割されるのでA→Bとなるのが自然。
 - C:
