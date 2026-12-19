@@ -10,3 +10,8 @@ title: "Social Hack Day"
 
 [[Social Hack Day #50]]で初めて参加した
 [[Social Hack Day #52]]
+[[Social Hack Day #57]]
+[[Social Hack Day #64]]
+[[Social Hack Day #69]]
+[[Social Hack Day #70]]: [[OSSクエスト]]の始まり
+[[Social Hack Day #79]]
