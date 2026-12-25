@@ -9,3 +9,7 @@ title: "YADOM"
 - 吸ってみたら「あれ？期待したほど匂いがしないぞ？」
     - 全部漏れてるのではw
 - [[REBOO]]の方がいい
+
+![image](https://scrapbox.io/files/6b2dddcd201af74497553218.jpeg)
+![image](https://scrapbox.io/files/6b2dddd3201af74497553238.jpeg)
+仕組みがだいぶ違う
